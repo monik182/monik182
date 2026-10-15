@@ -46,7 +46,7 @@ The Sheet stays the source of truth while the app adds drag-and-drop workflows, 
 
 <img src="assets/badges/react.svg" alt="React" height="27" /> <img src="assets/badges/typescript.svg" alt="TypeScript" height="27" /> <img src="assets/badges/google-sheets.svg" alt="Google Sheets" height="27" /> <img src="assets/badges/claude.svg" alt="Claude" height="27" /> <img src="assets/badges/vite.svg" alt="Vite" height="27" />
 
-→ <a href="https://github.com/monik182/sheet-to-kanban" target="_blank" rel="noopener noreferrer">View the source</a> · Case study coming soon
+→ <a href="https://github.com/monik182/sheet-to-kanban" target="_blank" rel="noopener noreferrer">View the source</a> · <a href="https://monicarvajal.com/projects/sheets-to-kanban/" target="_blank" rel="noopener noreferrer">Read the case study</a>
 
 ---
 
