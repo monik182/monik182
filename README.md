@@ -88,6 +88,16 @@ I built it for the long reads piled up in my open tabs: natural voices, word-by-
 
 ---
 
+### 🎶 Setlist to Playlist
+
+Turns a concert setlist, or a screenshot of any song list, into a Spotify playlist.
+
+<img src="assets/badges/react.svg" alt="React" height="27" /> <img src="assets/badges/typescript.svg" alt="TypeScript" height="27" /> <img src="assets/badges/claude.svg" alt="Claude" height="27" />
+
+→ <a href="https://monicarvajal.com/projects/setlist-playlist" target="_blank" rel="noopener noreferrer">Read the case study</a>
+
+---
+
 ## Tech I use
 
 <img src="assets/badges/typescript.svg" alt="TypeScript" height="27" /> <img src="assets/badges/javascript.svg" alt="JavaScript" height="27" /> <img src="assets/badges/react.svg" alt="React" height="27" /> <img src="assets/badges/next-js.svg" alt="Next.js" height="27" /> <img src="assets/badges/node-js.svg" alt="Node.js" height="27" /> <img src="assets/badges/python.svg" alt="Python" height="27" /> <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="27" /> <img src="assets/badges/supabase.svg" alt="Supabase" height="27" /> <img src="assets/badges/openai.svg" alt="OpenAI" height="27" /> <img src="assets/badges/azure.svg" alt="Azure" height="27" /> <img src="assets/badges/vite.svg" alt="Vite" height="27" />
