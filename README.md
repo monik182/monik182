@@ -12,6 +12,18 @@ Based in Valencia, Spain.
 
 ## Selected projects
 
+### 💸 Expense Report
+
+A personal expense tracker that rolls three currencies and several banks into one number.
+
+It reads my bank emails, decrypts and parses monthly statements, shows purchases the minute they happen, and adds a budget, a yearly report and a list of subscriptions on top.
+
+<img src="assets/badges/react.svg" alt="React" height="27" /> <img src="assets/badges/typescript.svg" alt="TypeScript" height="27" /> <img src="assets/badges/supabase.svg" alt="Supabase" height="27" /> <img src="assets/badges/ai.svg" alt="AI" height="27" />
+
+→ <a href="https://monicarvajal.com/projects/expense-report" target="_blank" rel="noopener noreferrer">Read the case study</a>
+
+---
+
 ### 🎬 Cinefile
 
 A personal movie library that turns saved Instagram recommendations into structured, searchable media.
@@ -26,7 +38,7 @@ The app itself is private, but I documented the product decisions, architecture 
 
 ---
 
-### 🗓️ <a href="https://plannerapp.site/" target="_blank" rel="noopener noreferrer">12 Week Planner</a>
+### 🗓️ <a href="https://plannerapp.site/" target="_blank" rel="noopener noreferrer">The Planner App</a>
 
 A focused planning tool built around the 12 Week Year methodology.
 
@@ -64,13 +76,15 @@ It also adapts the output based on the cinema and screening details.
 
 ---
 
-## Currently experimenting
+### 🎧 <a href="https://chromewebstore.google.com/detail/web-to-podcast/habjlbemidjpkljgclnnicmcookcpiap" target="_blank" rel="noopener noreferrer">Web to Podcast</a>
 
-### 📄 PDF Expense Extractor
+A Chrome extension that narrates any article or PDF, with a synced transcript.
 
-An experiment around turning PDF expense documents into structured spreadsheet data.
+I built it for the long reads piled up in my open tabs: natural voices, word-by-word following, no backend and bring your own keys.
 
-<img src="assets/badges/react.svg" alt="React" height="27" /> <img src="assets/badges/openai.svg" alt="OpenAI" height="27" /> <img src="assets/badges/supabase.svg" alt="Supabase" height="27" />
+<img src="assets/badges/javascript.svg" alt="JavaScript" height="27" /> <img src="assets/badges/claude.svg" alt="Claude" height="27" /> <img src="assets/badges/ai.svg" alt="AI" height="27" />
+
+→ <a href="https://chromewebstore.google.com/detail/web-to-podcast/habjlbemidjpkljgclnnicmcookcpiap" target="_blank" rel="noopener noreferrer">Get the extension</a> · <a href="https://monicarvajal.com/projects/web-to-podcast" target="_blank" rel="noopener noreferrer">Read the case study</a>
 
 ---
 
@@ -79,16 +93,6 @@ An experiment around turning PDF expense documents into structured spreadsheet d
 <img src="assets/badges/typescript.svg" alt="TypeScript" height="27" /> <img src="assets/badges/javascript.svg" alt="JavaScript" height="27" /> <img src="assets/badges/react.svg" alt="React" height="27" /> <img src="assets/badges/next-js.svg" alt="Next.js" height="27" /> <img src="assets/badges/node-js.svg" alt="Node.js" height="27" /> <img src="assets/badges/python.svg" alt="Python" height="27" /> <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="27" /> <img src="assets/badges/supabase.svg" alt="Supabase" height="27" /> <img src="assets/badges/openai.svg" alt="OpenAI" height="27" /> <img src="assets/badges/azure.svg" alt="Azure" height="27" /> <img src="assets/badges/vite.svg" alt="Vite" height="27" />
 
 I care more about choosing the right tools for the problem than using a specific stack.
-
----
-
-## Older experiments
-
-### WeShowUpClub · Archived
-
-A group habit tracker I built to experiment with shared accountability and habit tracking.
-
-The project is no longer active, but it was part of the path that led to the products I'm building now.
 
 ---
 
