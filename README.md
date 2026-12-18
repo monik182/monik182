@@ -24,7 +24,7 @@ It reads my bank emails, decrypts and parses monthly statements, shows purchases
 
 ---
 
-### 🎬 Cinefile
+### 🎬 <a href="https://cinefile-demo.monicarvajal.com/" target="_blank" rel="noopener noreferrer">Cinefile</a>
 
 A personal movie library that turns saved Instagram recommendations into structured, searchable media.
 
