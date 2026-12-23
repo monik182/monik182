@@ -50,6 +50,18 @@ I originally built it for myself after getting tired of maintaining the same pla
 
 ---
 
+### 🧹 House Chores
+
+A household chore system that uses Google Calendar as its database.
+
+It emails whoever is due, keeps reminding them for up to 7 days or until the chore is marked done, and logs who did it. A sentence typed to Claude creates the chores.
+
+<img src="assets/badges/javascript.svg" alt="JavaScript" height="27" /> <img src="assets/badges/claude.svg" alt="Claude" height="27" />
+
+→ <a href="https://monicarvajal.com/projects/house-chores" target="_blank" rel="noopener noreferrer">Read the case study</a>
+
+---
+
 ### 🗂️ <a href="https://github.com/monik182/sheet-to-kanban" target="_blank" rel="noopener noreferrer">Sheet to Kanban</a>
 
 A pixel-art Kanban interface built on top of Google Sheets.
