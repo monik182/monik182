@@ -42,7 +42,7 @@ The app itself is private, but I documented the product decisions, architecture 
 
 A focused planning tool built around the 12 Week Year methodology.
 
-I originally built it for myself after getting tired of maintaining the same planning structure in spreadsheets. It now has **350+ registered users**, grown organically.
+I originally built it for myself after getting tired of maintaining the same planning structure in spreadsheets. It now has **420+ registered users**, grown organically.
 
 <img src="assets/badges/react.svg" alt="React" height="27" /> <img src="assets/badges/next-js.svg" alt="Next.js" height="27" /> <img src="assets/badges/supabase.svg" alt="Supabase" height="27" />
 
